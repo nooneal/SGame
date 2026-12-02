@@ -1,0 +1,13 @@
+input_type,min_level,max_level,intensity,data_string
+SHORT_TAP,0,25,LOW,اكتبي العبارة هنا
+SHORT_TAP,26,50,MODERATE,اكتبي العبارة هنا
+SHORT_TAP,51,75,INTENSE,اكتبي العبارة هنا
+SHORT_TAP,76,100,PEAK,اكتبي العبارة هنا
+LONG_PRESS,0,25,LOW,اكتبي العبارة هنا
+LONG_PRESS,26,50,MODERATE,اكتبي العبارة هنا
+LONG_PRESS,51,75,INTENSE,اكتبي العبارة هنا
+LONG_PRESS,76,100,PEAK,اكتبي العبارة هنا
+SWIPE,0,25,LOW,اكتبي العبارة هنا
+SWIPE,26,50,MODERATE,اكتبي العبارة هنا
+SWIPE,51,75,INTENSE,اكتبي العبارة هنا
+SWIPE,76,100,PEAK,اكتبي العبارة هنا
